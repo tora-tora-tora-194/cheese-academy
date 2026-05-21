@@ -1,0 +1,306 @@
+* {
+  box-sizing: border-box;
+}
+/* チーズアカデミータイトルの箇所 */
+#header {
+
+  display: flex;              /* 横並び */
+  align-items: center;        /* 縦中央 */
+  justify-content: space-between; /* 左右に分ける */
+  padding: 10px 10%;  /*ベタづけを修正*/
+}
+/* チーズアカデミータイトルの右横 */
+.menu ul {
+  font-size: 21px;
+    display: flex;          /* メニューも横並び */
+  gap: 40px;                  /* 間隔（画像と同じ感じ） */
+  list-style: none;           /* ・を消す */
+  margin: 0;
+  padding: 0;
+}
+/* 4枚の画像 */
+.mainvisual {
+    background-image: url("../img/mainbg.png");
+    background-size: cover;      /* 画面いっぱいに広げる */
+  background-position: center; /* 中央配置 */
+  height: 400px;  /* ←これ重要 */
+  font-size: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* 縦中央 */
+  align-items: center;     /* 横中央 */
+  color: white;            /* 文字を白にする */
+}
+
+/* ABOUTからの文章*/
+
+.content{
+    font-size: 18px;
+  padding: 60px 0;
+text-align: center;
+}
+
+  .c1{color: yellowgreen;}
+  .c1{margin-bottom: 30px;margin-top: 60PX;}
+  .c2{margin-bottom: 30px;}
+  .c3{margin-bottom: 40px;}
+  .c4{margin-bottom: 40px;}
+  .c5{margin-bottom: 80px;}
+  .c6{margin-top: 60px;margin-bottom: 30px;}
+  .c7{margin-top: 30px;margin-bottom: 60px;}
+
+.course1{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px; /* 全体の最大幅を決める */
+  margin: 0 auto;    /* 全体を真ん中に寄せる */}
+
+  .c8{
+    margin-top:  120px;
+    margin-bottom: 40px;
+    font-size: 18px;}
+  .text{
+    display: flex;
+    width: 50%;
+   flex-direction: column;}
+   .course1-title{
+    font-size: 18px;       /* 文字を大きくする */
+  font-weight: bold;     /* 文字を太くする */
+  margin-top: 120px;
+  margin-bottom: 40px;   /* 下の説明文との間に隙間を作る */
+   }
+  
+
+    .course1 img{
+    width: 50%;         /* 左半分 */
+}
+
+
+.course2 {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px; /* 全体の最大幅を決める */
+  margin: 0 auto;    /* 全体を真ん中に寄せる */
+}
+
+.text2  {
+    display: flex;
+    width: 50%;
+   flex-direction: column;
+}
+
+  .course2-taitle{
+    font-size: 18px;       /* 文字を大きくする */
+  font-weight: bold;     /* 文字を太くする */
+  margin-top: 120px;
+  margin-bottom: 40px;   /* 下の説明文との間に隙間を作る */
+   }
+
+.course2 img {
+  width: 50%;
+}
+
+.course3 {
+     display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  max-width: 1200px; /* 全体の最大幅を決める */
+  margin: 0 auto;    /* 全体を真ん中に寄せる */
+
+}
+
+.text3{
+    display: flex;
+    width: 50%;
+   flex-direction: column;
+}
+
+.courese3-taitale{
+    font-size: 18px;       /* 文字を大きくする */
+  font-weight: bold;     /* 文字を太くする */
+  margin-top: 120px;
+  margin-bottom: 40px;   /* 下の説明文との間に隙間を作る */
+   }
+
+.course3 img{
+    width: 50%;         /* 左半分 */
+}
+
+.text5{ 
+    text-align: center;
+}
+.text5{
+    margin-top: 60px;
+}
+.text5{
+    margin-bottom: 60px;
+}
+
+/* 全体を横並び */
+.news-wrap {
+  display: flex;
+  justify-content: center; /* ←中央に寄せる */
+  gap: 30px;               /* カード同士の間 */
+}
+
+/* 1つ1つのカード */
+.news {
+  width: 300px;
+  display: flex;
+  flex-direction: column; /* ←画像の下にテキスト */
+}
+
+/* 画像 */
+.news img {
+  width: 100%;
+}
+
+/* テキスト */
+.text4 {
+  margin-top: 15px;
+}
+
+.news {
+  transition: 0.5s; /* なめらかに変化 */
+}
+
+.news:hover {
+   transform: translateY(-5px);
+}
+
+
+.text6{ text-align: center;}
+.text6{
+    margin-top: 60px;
+}
+.text6{
+    margin-bottom: 60px;
+}
+.text6{font-size: 18px;}
+.text6:hover{
+    transform: translateY(-5px);
+    background-color:royalblue
+}
+.text7{
+    text-align: center;
+}
+.text7{font-size: 18px;}
+
+.text8{
+    text-align: center;
+}
+.text8{font-size: 14px;}
+.text8{margin-top: 30px;}
+.text8{margin-bottom: 60px;}
+
+.map iframe {
+  width: 100%;
+  height: 400px;
+}
+
+.text9{
+    text-align: center;
+}
+.text9{font-size: 14px;}
+.text9{margin-top: 60px;}
+.text9{margin-bottom: 30px;}
+
+.text10{
+    text-align: center;
+}
+.text10{font-size: 14px;}
+.text10{margin-bottom: 30px;}
+
+.text11{
+    text-align: center;
+}
+.text11{font-size: 14px;}
+.text11{margin-bottom: 30px;}
+
+.text12{
+    text-align: center;
+}
+.text12{font-size: 14px;}
+.text12{margin-bottom: 30px;}
+
+.text13{
+    text-align: center;
+}
+.text13{font-size: 14px;}
+.text13{margin-bottom: 30px;}
+
+.text14{
+    text-align: center;
+}
+.text14{font-size: 14px;}
+.text14{margin-top: 120px;}
+
+.text15{
+    text-align: center;
+}
+.text15{font-size: 14px;}
+.text15{margin-bottom: 60px;}
+.text15{margin-top: 30px;}
+
+.text16{
+    text-align: center;
+}
+.text16{font-size: 14px;}
+
+.text17{
+    text-align: center;
+}
+.text17{font-size: 14px;}
+.text17{margin-bottom: 70px;}
+.text17{margin-top: 30px;}
+
+.contact {
+  width: 90%;
+  max-width: 650px;
+  margin: 60px auto;
+}
+
+.course3{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 枠線 */
+.form-item {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* 入力欄のデザインを一括設定 */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px; /* 少し角を丸くすると柔らかい印象に */
+  box-sizing: border-box; /* はみ出し防止 */
+  font-size: 16px; /* フォントサイズ */}
+
+/* ボタン */
+button {
+  display: block;      /* 1. まずブロック要素にする */
+  width: 200px;        /* 2. ボタンの横幅を決める */
+  margin: 40px auto 0; /* 3. 左右を auto にして中央へ（40pxは上の余白） */
+  background-color: #ffcc00;
+  border: none;
+}
+
+.text18{text-align: center;}
+.text18{margin-top: 10px;margin-bottom: 30px;}
+.text18{background-color: #707070;
+}
+.text18{padding: 40px 20px;}
+.text18{color:white;}
